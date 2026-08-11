@@ -1,0 +1,35 @@
+FEATURES AND HANDOVER SUMMARY
+=============================
+
+Application type: Portable Windows desktop application
+Database: Local SQLite database, automatically created
+External database server: Not required
+
+Implemented improvements
+------------------------
+1. Dropdown navigation
+   - Master Data group: Customers, Products, Vendors
+   - Transactions group: Transaction Hub, Purchases, Sales
+
+2. Separate transaction areas
+   - Dedicated Purchase ledger and invoice builder
+   - Dedicated Sales ledger and invoice builder
+   - Batch-level stock validation in Sales
+
+3. Receipts
+   - Purchase receipt and Sales receipt layouts
+   - Grouped by invoice number, including all invoice items
+   - Customer or vendor details
+   - Subtotal, discount, and final total
+   - Print dialog
+   - PDF export
+   - Receipt access from existing ledger rows
+
+Supporting files
+----------------
+- Inventory_Data_Template.xlsx contains Vendors, Products, Customers, Purchases, and Sales sheets with dropdowns and formulas.
+- inventory_database_setup.sql contains the application-compatible schema and reporting views.
+
+Handover rule
+-------------
+Share the complete ZIP file. The recipient should extract it before running the EXE.

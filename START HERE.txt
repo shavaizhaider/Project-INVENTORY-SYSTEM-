@@ -1,0 +1,43 @@
+INVENTORY MANAGEMENT SYSTEM - CLIENT READY PORTABLE EDITION
+===========================================================
+
+HOW TO START
+1. Extract the complete ZIP folder to your laptop.
+2. Keep all files and folders together.
+3. Double-click "Inventory Management System.exe".
+   You can also double-click "Launch Inventory System.bat".
+4. The application creates its local database automatically on first run.
+
+IMPORTANT
+- Do not copy only the EXE file. The EXE needs the resources and DLL files in this folder.
+- No SQL Server, MySQL, or separate database installation is required.
+- Use the "Backup DB" button inside the application regularly.
+- Use "Import Data" to restore an application JSON export or SQLite database backup.
+- Windows may show a security warning for an unsigned application. Choose "More info" and then "Run anyway" only when the ZIP was received from your trusted provider.
+
+NEW FEATURES INCLUDED
+- Collapsible dropdown navigation for Master Data and Transactions.
+- Separate Purchase and Sales sections.
+- Multi-item purchase invoices with separate batch numbers.
+- Multi-item sales invoices with customer and batch dropdowns.
+- Receipt preview after saving an invoice.
+- Receipt button in existing Purchase and Sales ledgers.
+- Print Receipt and Save as PDF options.
+
+INCLUDED SUPPORTING FILES
+- Inventory_Data_Template.xlsx
+  A structured Excel workbook for client data preparation, migration, and readable backup.
+- inventory_database_setup.sql
+  The complete SQLite schema, indexes, stock view, and receipt views for technical reference or manual database setup.
+
+RECOMMENDED FIRST-TIME SETUP
+1. Add or review Vendors.
+2. Add or review Products.
+3. Add Customers.
+4. Enter opening stock through the Purchase section.
+5. Record outgoing stock through the Sales section.
+6. Open a receipt from the ledger and test Print / Save as PDF.
+7. Create your first database backup.
+
+DATA STORAGE
+The live database is saved in the signed-in Windows user's application data folder. This keeps each laptop's data separate. Use the application's Backup DB function whenever data needs to be moved or protected.
