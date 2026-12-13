@@ -1,0 +1,7 @@
+{
+  "name": "inventory-management-desktop",
+  "version": "1.0.0",
+  "description": "Inventory management desktop application built with Electron and SQLite.",
+  "author": "WeConnect Developers",
+  "main": "main.js"
+}

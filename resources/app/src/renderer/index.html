@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Inventory Management System</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand-card">
+          <div class="brand-mark">IMS</div>
+          <div class="brand-copy">
+            <p class="brand-eyebrow">Desktop Inventory</p>
+            <h1 class="brand-title">Inventory Management</h1>
+            <p class="brand-caption">System</p>
+          </div>
+        </div>
+
+        <nav class="nav-links">
+          <button class="nav-link active" data-view="dashboard">Dashboard</button>
+
+          <div class="nav-group">
+            <button class="nav-group-toggle" type="button" data-nav-group="masters" aria-expanded="false">
+              <span>Master Data</span>
+              <span class="nav-chevron" aria-hidden="true">⌄</span>
+            </button>
+            <div class="nav-submenu" data-nav-menu="masters" hidden>
+              <button class="nav-link nav-sub-link" data-view="customers">Customers</button>
+              <button class="nav-link nav-sub-link" data-view="products">Products</button>
+              <button class="nav-link nav-sub-link" data-view="vendors">Vendors</button>
+            </div>
+          </div>
+
+          <div class="nav-group">
+            <button class="nav-group-toggle active-group" type="button" data-nav-group="transactions" aria-expanded="true">
+              <span>Transactions</span>
+              <span class="nav-chevron" aria-hidden="true">⌄</span>
+            </button>
+            <div class="nav-submenu" data-nav-menu="transactions">
+              <button class="nav-link nav-sub-link" data-view="new-entry">Transaction Hub</button>
+              <button class="nav-link nav-sub-link purchase-link" data-view="purchase">Purchases</button>
+              <button class="nav-link nav-sub-link sales-link" data-view="sales">Sales</button>
+            </div>
+          </div>
+
+          <button class="nav-link" data-view="inventory">Inventory</button>
+          <button class="nav-link" data-view="reports">Reports</button>
+
+          <div class="nav-group">
+            <button class="nav-group-toggle" type="button" data-nav-group="calculus" aria-expanded="false">
+              <span>Calculus &amp; Math Apps</span>
+              <span class="nav-chevron" aria-hidden="true">⌄</span>
+            </button>
+            <div class="nav-submenu" data-nav-menu="calculus" hidden>
+              <button class="nav-link nav-sub-link" data-view="calc-dashboard">Calculus Dashboard</button>
+              <button class="nav-link nav-sub-link" data-view="calc-functions-limits">Functions, Limits &amp; Continuity</button>
+              <button class="nav-link nav-sub-link" data-view="calc-differentiation">Differentiation &amp; Rates</button>
+              <button class="nav-link nav-sub-link" data-view="calc-tangents">Tangents, Normals &amp; Approx.</button>
+              <button class="nav-link nav-sub-link" data-view="calc-optimization">Optimization &amp; EOQ</button>
+              <button class="nav-link nav-sub-link" data-view="calc-theorems">Rolle's &amp; Mean Value Thm.</button>
+              <button class="nav-link nav-sub-link" data-view="calc-integration">Integration &amp; Cumulative</button>
+              <button class="nav-link nav-sub-link" data-view="calc-riemann">Numerical &amp; Riemann Sums</button>
+              <button class="nav-link nav-sub-link" data-view="calc-learning">Calculus Learning Centre</button>
+            </div>
+          </div>
+        </nav>
+
+        <div class="sidebar-footer clickable-footer" data-external-url="https://muhammadabdullahwali.vercel.app/">
+          <p>Developed by WeConnect Developers</p>
+          <button
+            class="profile-link profile-link-button"
+            type="button"
+            data-external-url="https://muhammadabdullahwali.vercel.app/"
+          >
+            Visit Developer Profile
+          </button>
+        </div>
+      </aside>
+
+      <main class="main-panel">
+        <header class="topbar">
+          <div>
+            <p class="page-eyebrow">Operational Console</p>
+            <h2 id="page-title">Dashboard</h2>
+            <p id="page-subtitle">Live KPIs, ledgers, and stock status.</p>
+          </div>
+
+          <div class="topbar-actions">
+            <button id="report-pdf-button" class="ghost-button hidden" type="button">Export Report PDF</button>
+            <button id="import-button" class="ghost-button" type="button">Import Data</button>
+            <button id="export-button" class="ghost-button" type="button">Export JSON</button>
+            <button id="backup-button" class="secondary-button" type="button">Backup DB</button>
+            <button id="refresh-button" class="secondary-button" type="button">Refresh Data</button>
+          </div>
+        </header>
+
+        <section id="content" class="content-area"></section>
+      </main>
+    </div>
+
+    <div id="entity-modal" class="modal-overlay hidden" aria-hidden="true">
+      <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="modal-header">
+          <div>
+            <h3 id="modal-title">Manage Record</h3>
+            <p id="modal-subtitle">Edit and save details.</p>
+          </div>
+          <button id="modal-close" class="modal-close" type="button" data-action="close-modal" aria-label="Close modal">
+            x
+          </button>
+        </div>
+        <div id="modal-body" class="modal-body"></div>
+      </div>
+    </div>
+
+    <div id="toast" class="toast hidden" aria-live="polite"></div>
+
+    <script src="./calculus/mathEngine.js"></script>
+    <script src="./calculus/inventoryAnalytics.js"></script>
+    <script src="./calculus/svgCharts.js"></script>
+    <script src="./calculus/calculusViews.js"></script>
+    <script src="./app.js"></script>
+  </body>
+  </html>
