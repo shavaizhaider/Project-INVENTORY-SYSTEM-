@@ -235,13 +235,6 @@ textarea {
   cursor: pointer;
 }
 
-.sidebar-footer p {
-  margin: 0;
-  font-size: 0.85rem;
-  line-height: 1.45;
-  color: rgba(255, 255, 255, 0.84);
-}
-
 .profile-link {
   color: #dcecff;
   text-decoration: none;
